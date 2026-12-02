@@ -1,0 +1,11 @@
+{
+  "slug": "two-port-packet-switch",
+  "title": "Two-Port Packet Switch",
+  "columns": [
+    "Clock",
+    "Action",
+    "Output 0",
+    "Input accepts"
+  ],
+  "sampleCount": 4
+}
